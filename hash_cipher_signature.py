@@ -1,6 +1,6 @@
 """
 Security Toolkit
-Author: Your Name
+Author: Kaleb Nightenhelser
 
 Features:
 1. Generate SHA-256 hashes for strings
